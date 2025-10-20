@@ -1,0 +1,5 @@
+s=str(input("Enter a sentence of your choice: "))
+a=str(input("Enter a word you want to calculate frequency of, from the sentence: "))
+l=len(s)
+f=s.count(a,0,l)
+print("The frequency of searched word is: ",f)
